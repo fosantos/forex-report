@@ -2,7 +2,7 @@
   "meta": {
     "version": 1,
     "created": "17/08/2026",
-    "lastUpdated": "28/11/2026",
+    "lastUpdated": "12/12/2026",
     "pairs": [
       "EUR/USD",
       "USD/JPY",
@@ -26,7 +26,19 @@
       "revoked": "A watching ticket withdrawn by a later report before its trigger fired (e.g. levels re-priced on the current data basis); realized R is null."
     }
   },
-  "watching": [],
+  "watching": [
+    {
+      "pair": "AUD/USD",
+      "reportDate": "12/12/2026",
+      "direction": "short",
+      "setup": "breakdown",
+      "entry": 0.652,
+      "stop": 0.6605,
+      "target": 0.635,
+      "plannedR": 2.0,
+      "triggerRule": "Monday 14/12 close under 0.6534 (Friday's 9-month-low close) followed by a Tuesday 15/12 confirming close under Monday's (post-China-data, Tue 02:00 UTC) — entry = the Tuesday close (ref 0.6520); void if the breakdown starts Tuesday or later: a Wednesday confirming close lands inside the AU-jobs (Thu 00:30 UTC) 24h window; only closes after the 12/12 report count; valid on the 14-15/12 closes"
+    }
+  ],
   "open": [],
   "closed": [
     {
