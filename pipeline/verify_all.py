@@ -8,11 +8,11 @@ PAGE = {
     "EUR/USD": "eur-usd.html", "USD/JPY": "usd-jpy.html", "AUD/USD": "aud-usd.html",
     "GBP/USD": "gbp-usd.html", "EUR/JPY": "eur-jpy.html", "GBP/JPY": "gbp-jpy.html",
 }
-TODAY_TS = "21/12/2026 22:02 UTC"
-TODAY_DATE = "21/12/2026"  # report edition: 21/12/2026, on the 21/12/2026 basis session
+TODAY_TS = "22/12/2026 23:04 UTC"
+TODAY_DATE = "22/12/2026"  # report edition: 22/12/2026, on the 22/12/2026 basis session
 STALE_DATES = ["18/09/2026", "02/09/2026", "01/09/2026", "28/08/2026", "24/08/2026", "20/08/2026", "19/08/2026", "18/08/2026", "17/08/2026", "14/08/2026", "13/08/2026", "11/08/2026", "03/08/2026", "02/08/2026"]
-TICKER = [("EUR/USD","+0.03%"),("USD/JPY","+0.07%"),("AUD/USD","+0.22%"),
-          ("GBP/USD","-0.09%"),("EUR/JPY","+0.10%"),("GBP/JPY","-0.01%")]
+TICKER = [("EUR/USD","-0.16%"),("USD/JPY","+0.04%"),("AUD/USD","+0.19%"),
+          ("GBP/USD","+0.00%"),("EUR/JPY","-0.12%"),("GBP/JPY","+0.04%")]
 errors = []
 
 with open(INDEX, encoding="utf-8") as f:
