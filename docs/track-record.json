@@ -2,7 +2,7 @@
   "meta": {
     "version": 1,
     "created": "17/08/2026",
-    "lastUpdated": "22/12/2026",
+    "lastUpdated": "23/12/2026",
     "pairs": [
       "EUR/USD",
       "USD/JPY",
@@ -26,19 +26,7 @@
       "revoked": "A watching ticket withdrawn by a later report before its trigger fired (e.g. levels re-priced on the current data basis); realized R is null."
     }
   },
-  "watching": [
-    {
-      "pair": "EUR/USD",
-      "reportDate": "22/12/2026",
-      "direction": "short",
-      "setup": "breakdown",
-      "entry": 1.069,
-      "stop": 1.0754,
-      "target": 1.055,
-      "plannedR": 2.19,
-      "triggerRule": "Tuesday 22/12 close 1.0690 under the 1.0704 base (Wed 16/12 and Fri 18/12 9-month-low closes) followed by a Wednesday 23/12 confirming close under Tuesday's (post-PCE/GDP, Wed 13:30 GMT) — entry = the Wednesday close (ref 1.0690); void if Wednesday doesn't confirm (close at/above 1.0690): Thursday is Christmas Eve and Friday is Christmas — no re-arm on dead tape; only closes after the 22/12 report count; valid on the 23/12 close only"
-    }
-  ],
+  "watching": [],
   "open": [
     {
       "pair": "AUD/USD",
@@ -51,7 +39,20 @@
       "plannedR": 2.0,
       "triggerRule": "Monday 14/12 close under 0.6534 (Friday's 9-month-low close) followed by a Tuesday 15/12 confirming close under Monday's (post-China-data, Tue 02:00 UTC) — entry = the Tuesday close (ref 0.6520); void if the breakdown starts Tuesday or later: a Wednesday confirming close lands inside the AU-jobs (Thu 00:30 UTC) 24h window; only closes after the 12/12 report count; valid on the 14-15/12 closes",
       "entryDate": "15/12/2026",
-      "note": "triggered at the 15/12 close: the 14/12 close 0.64851 broke under 0.6534 and the 15/12 close 0.64421 confirmed under Monday's post-China-data (industry 4.6%, retail 0.5% miss) — close-based stop 0.6605 / target 0.6350, 10-session expiry at the 30/12 close; Wednesday sank to 0.64008 (51 pips off target), then Thu 0.64404 / Fri 0.64683 / Mon 0.64826 bounced on mixed AU jobs (+17.9k, full-time -41.8k), Tue 0.64952 extended on the RBA minutes' hawkish hold (unanimous 4.85%, restrictive 'for a time') — neither level close-crossed, still open"
+      "note": "triggered at the 15/12 close: the 14/12 close 0.64851 broke under 0.6534 and the 15/12 close 0.64421 confirmed under Monday's post-China-data (industry 4.6%, retail 0.5% miss) — close-based stop 0.6605 / target 0.6350, 10-session expiry at the 30/12 close; Wednesday sank to 0.64008 (51 pips off target), then Thu 0.64404 / Fri 0.64683 / Mon 0.64826 bounced on mixed AU jobs (+17.9k, full-time -41.8k), Tue 0.64952 extended on the RBA minutes' hawkish hold (unanimous 4.85%, restrictive 'for a time'), Wed 0.64965 pinned flat post-PCE (hot core 3.4%, GDP 4.3%) — neither level close-crossed, still open"
+    },
+    {
+      "pair": "EUR/USD",
+      "reportDate": "22/12/2026",
+      "direction": "short",
+      "setup": "breakdown",
+      "entry": 1.06781,
+      "stop": 1.0754,
+      "target": 1.055,
+      "plannedR": 2.19,
+      "triggerRule": "Tuesday 22/12 close 1.0690 under the 1.0704 base (Wed 16/12 and Fri 18/12 9-month-low closes) followed by a Wednesday 23/12 confirming close under Tuesday's (post-PCE/GDP, Wed 13:30 GMT) — entry = the Wednesday close (ref 1.0690); void if Wednesday doesn't confirm (close at/above 1.0690): Thursday is Christmas Eve and Friday is Christmas — no re-arm on dead tape; only closes after the 22/12 report count; valid on the 23/12 close only",
+      "entryDate": "23/12/2026",
+      "note": "triggered at the 23/12 close: the 22/12 close 1.0690 broke under the 1.0704 base and the 23/12 close 1.06781 confirmed under Tuesday's post-PCE/GDP (core 3.4% 3y-high, GDP 4.3% confirmed) — close-based stop 1.0754 / target 1.0550, 10-session expiry at the 08/01 close; entry 12 pips under the 1.0690 ref"
     }
   ],
   "closed": [
